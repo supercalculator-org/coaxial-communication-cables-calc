@@ -1,0 +1,21 @@
+{
+  "article_id": "TRD-02813",
+  "article_key": "coax-cable-phase-stability-extreme-100-to-5000-ppm",
+  "title_en": "100 → 5000 ppm/℃: a 50× cliff in coax phase stability under temperature",
+  "source_report": "https://www.supercalculator.top/insights/coax-cable-phase-stability-extreme-100-to-5000-ppm",
+  "chart_type": "bar",
+  "unit": "ppm/℃",
+  "labels": [
+    "下限边界",
+    "常规基准",
+    "上限边界",
+    "越界压力测试"
+  ],
+  "values": [
+    100,
+    2000,
+    4250,
+    5000
+  ],
+  "highlight_index": 3
+}

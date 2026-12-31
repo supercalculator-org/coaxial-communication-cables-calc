@@ -1,0 +1,21 @@
+{
+  "name": "100-5000-ppm-c-a-50-cliff-in-coax-phase-stability-temperature",
+  "version": "1.0.0",
+  "private": true,
+  "type": "commonjs",
+  "description": "100 → 5000 ppm/℃: a 50× cliff in coax phase stability under temperature — reproducible calculators & Insights report",
+  "license": "MIT",
+  "author": "TRANSCEND DATA LLC",
+  "scripts": {
+    "run": "node src/run_all.js",
+    "test": "node src/run_all.js"
+  },
+  "keywords": [
+    "Long-tail Lookup Tables",
+    "LT-03",
+    "trend",
+    "calculator",
+    "insights",
+    "open-data"
+  ]
+}
